@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Geoid beta</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <strong>Geoid <small>beta</small></strong>
+  <a href="#cerca">Cerca</a><a href="#libreria">Libreria</a><a href="#statistiche">Statistiche</a><a href="#wrapped">Wrapped</a><a href="#impostazioni">Impostazioni</a>
+</nav>
+<main id="view"></main>
+<aside id="player">
+  <div id="video"><div id="yt"></div></div>
+  <p id="now">Scegli un brano per iniziare</p>
+  <div class="row">
+    <button id="prev">Indietro</button><button id="play">Riproduci</button><button id="next">Avanti</button><button id="save">Salva</button>
+  </div>
+  <ol id="queue"></ol>
+</aside>
+<dialog id="story"></dialog>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
